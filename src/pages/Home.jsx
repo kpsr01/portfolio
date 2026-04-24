@@ -1,3 +1,5 @@
+import profileImg from '../assets/image.png'
+
 const personalDetails = [
   { label: 'Name', value: 'Pranav Suhas Konduru' },
   { label: 'Phone Number', value: '+91-9440447572', href: 'tel:+919440447572' },
@@ -48,12 +50,7 @@ function Home() {
         </div>
 
         <div className="portrait-block" aria-label="Profile picture">
-          <img
-            src="src\assets\image.png"
-            alt="Profile portrait for Pranav Suhas Konduru"
-            width="150"
-            height="150"
-          />
+          <img src={profileImg} alt="Profile portrait for Pranav Suhas Konduru" width="150" height="150" />
           <div>
             <span>Mahindra University</span>
             <strong>Computer Science</strong>
